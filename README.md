@@ -1,5 +1,7 @@
 # chat-memory-migration
 
+<img width="1672" height="941" alt="d430fff6eff8aa9b29a9e06cb54d0d4b" src="https://github.com/user-attachments/assets/f6a3767f-3db1-4c99-885c-34907d59dbe0" />
+
 > **面向长期 AI 对话的无损存档与高保真记忆迁移 Skill**  
 > 把几十万字甚至上下文已锁死的历史聊天记录，安全清洗、隔离思考过程（CoT）、建立本地 SQLite FTS5 全文检索库，并高保真提炼为**分层记忆档案 + 可直接唤醒的提示词**——**压缩的是每次加载进上下文的体积，不是原始历史本身。**
 
