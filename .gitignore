@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Privacy: never commit any real chat exports, databases, or generated memory files
+backup/
+work/
+slices/
+my_migration/
+*.json
+*.jsonl
+*.db
+*.db-journal
+*.db-wal
+clean_history.md
+FULL_HISTORY.md
+thinking_archive.md
+tail_context*.md
+core_memory_profile*.md
+CORE.md
+MEMORY.md
+EPISODES.md
+MEMORY_INDEX.md
+FINAL_AUDIT.md
+CHUNK_INDEX.md
+MIGRATION_TEST.md
+CONTEXT_BUDGET.md
+MEMORY_MAINTENANCE.md
+PROJECT_COMPLETION_REPORT.md
+wakeup_*.txt
