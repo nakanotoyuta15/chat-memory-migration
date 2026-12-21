@@ -84,8 +84,9 @@ chat-memory-migration/
 
 ## 安装与使用方法
 
-### 一、作为 Antigravity / Agent Skill 安装
-
+### 一、作为 Antigravity / Agent Skill 安装（其他AI也可以，只不过作者用的反重力）
+注意！注意！注意！下面括号为作者亲笔注释，非常重要）
+（补：上传的记忆文件要解压，整个解压完的文件夹给AI读取，挑出你要的单独某个话题来记忆，直接给AI说你要那个会话的主题就行。这样来压缩）
 1. **全局安装（推荐，所有工作区自动可用）**：
    ```bash
    # Windows PowerShell
