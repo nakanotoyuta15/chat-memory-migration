@@ -1,4 +1,5 @@
 # chat-memory-migration
+<img width="1672" height="941" alt="d430fff6eff8aa9b29a9e06cb54d0d4b" src="https://github.com/user-attachments/assets/eee4cb04-77a8-4fac-a86f-a2c7d719bfc8" />
 
 
 > **面向长期 AI 对话的无损存档与高保真记忆迁移 Skill**  
